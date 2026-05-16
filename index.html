@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Tribune</title>
+  <style>
+    :root { color-scheme: light dark; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Rounded", "SF Pro", "Inter", system-ui, sans-serif;
+      max-width: 640px;
+      margin: 0 auto;
+      padding: 96px 24px;
+      line-height: 1.6;
+      color: #111;
+      background: #fff;
+    }
+    @media (prefers-color-scheme: dark) {
+      body { color: #e8e8e8; background: #0b0b0c; }
+      h1 { color: #ffffff; }
+      a.tile { background: #1a1a1c; color: #e8e8e8; }
+    }
+    h1 { font-size: 40px; margin: 0 0 8px; font-weight: 800; }
+    p.muted { color: #888; margin: 0 0 40px; }
+    .grid { display: grid; gap: 12px; }
+    a.tile {
+      display: block;
+      padding: 20px 22px;
+      border-radius: 14px;
+      background: #f4f4f5;
+      color: #111;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 17px;
+      transition: opacity .15s ease;
+    }
+    a.tile:hover { opacity: 0.8; }
+    a.tile small {
+      display: block;
+      font-weight: 400;
+      color: #888;
+      font-size: 13px;
+      margin-top: 2px;
+    }
+  </style>
+</head>
+<body>
+  <h1>Tribune</h1>
+  <p class="muted">AI Fan Cam · Stadium Videos</p>
+
+  <div class="grid">
+    <a class="tile" href="./support.html">
+      Support
+      <small>Get help or report a bug</small>
+    </a>
+    <a class="tile" href="./privacy.html">
+      Privacy Policy
+      <small>How we handle your data</small>
+    </a>
+    <a class="tile" href="./terms.html">
+      Terms of Service
+      <small>Rules for using Tribune</small>
+    </a>
+  </div>
+</body>
+</html>
